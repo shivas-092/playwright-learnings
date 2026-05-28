@@ -1,0 +1,21 @@
+[
+{
+"Email" : "admin1@email.com",
+"Password"  : "admin123"
+
+},
+
+{
+"Email" : "admin12@email.com",
+"Password"  : "admin1234"
+
+},
+
+{
+"Email" : "admin51@email.com",
+"Password"  : "admin1323"
+
+}
+
+
+]
